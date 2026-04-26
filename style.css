@@ -1,0 +1,21 @@
+#p-page{
+background-color:#f5f2e9;
+}
+#portfolio-section{
+    background-color: #faf9f5;
+}
+#story-body{
+    background-color: #f0ebe0;
+}
+.tag {
+    box-sizing: border-box;
+    padding: 6px 16px;
+    border: 1px solid rgba(201, 168, 76, 0.3);
+    color: var(--gold-light);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    font-family: 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition: background 0.3s, border-color 0.3s;
+}
